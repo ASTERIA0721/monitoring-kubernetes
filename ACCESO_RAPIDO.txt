@@ -1,0 +1,33 @@
+==============================================
+    PROYECTO DEVOPS LOCAL - ACCESO RÁPIDO
+==============================================
+
+🌐 URLs DE ACCESO:
+
+1. NGINX Application:
+   http://127.0.0.1
+   ✅ Túnel automático activo
+
+2. Grafana Dashboard:
+   http://127.0.0.1:3000
+   Usuario: admin
+   Password: admin
+   ✅ Túnel automático activo
+
+3. Prometheus (requiere port-forward):
+   kubectl port-forward -n prometheus svc/prometheus-server 9090:80
+   Luego acceder a: http://localhost:9090
+
+==============================================
+
+📊 DASHBOARDS INCLUIDOS EN GRAFANA:
+- Dashboard 315: Kubernetes Cluster Simple (optimizado para Minikube)
+- Dashboard 6417: Node Exporter Full (métricas del sistema)
+- Dashboard 1860: Node Exporter Simple (métricas de Linux)
+
+🔧 COMANDOS ÚTILES:
+- Ver estado: kubectl get pods --all-namespaces
+- Ver estado service: kubectl get svc --all-namespaces
+- Limpiar todo: bash scripts/cleanup.sh
+
+==============================================
